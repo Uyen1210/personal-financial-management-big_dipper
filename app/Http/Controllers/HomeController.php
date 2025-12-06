@@ -14,7 +14,6 @@ class HomeController extends Controller
     {
         $userId = Auth::id();
 
-        // ----- Lấy type và month -----
         $type = $request->get('type', 'expense');
         if (!in_array($type, ['income', 'expense'])) {
             $type = 'expense';
@@ -30,14 +29,12 @@ class HomeController extends Controller
             $monthParam = $selected->format('Y-m');
         }
 
-        // ----- Navigation months -----
         $months = collect();
         for ($i = 11; $i >= 0; $i--) {
             $m = $current->copy()->subMonths($i)->startOfMonth();
             $months->push($m->format('Y-m'));
         }
 
-        // ----- Query dữ liệu pie chart -----
         $year = $selected->year;
         $month = $selected->month;
 
@@ -56,7 +53,6 @@ class HomeController extends Controller
         $prev = $selected->copy()->subMonth()->format('Y-m');
         $next = $selected->copy()->addMonth()->format('Y-m');
 
-        // ----- Lấy ngân sách đúng theo tháng đang chọn -----
         $selectedMonth = $monthParam;
 
         $budgets = Budget::where('user_id', $userId)

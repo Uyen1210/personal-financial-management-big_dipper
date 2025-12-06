@@ -4,15 +4,12 @@
 
 @section('content')
     <style>
-        /* Layout chia 2 cột */
         .dashboard-layout {
             display: flex;
             gap: 30px;
             align-items: flex-start;
-            /* Căn hàng đầu bằng nhau */
         }
 
-        /* Định dạng chung cho các Card (Khung trắng) */
         .card-box {
             background: #ffffff;
             padding: 30px;
@@ -20,18 +17,15 @@
             box-shadow: 0 4px 20px -2px rgba(176, 196, 222, 0.3);
         }
 
-        /* Cột bên trái: Form (chiếm 35% chiều rộng) */
         .col-left {
             flex: 3.5;
             min-width: 300px;
         }
 
-        /* Cột bên phải: Lịch sử (chiếm 65% chiều rộng) */
         .col-right {
             flex: 6.5;
         }
 
-        /* Style cho các ô Input và Select */
         .form-group {
             margin-bottom: 20px;
         }
@@ -54,17 +48,14 @@
             outline: none;
             transition: all 0.3s;
             box-sizing: border-box;
-            /* Đảm bảo padding không làm vỡ layout */
         }
 
         input:focus,
         select:focus {
             border-color: #7F9FBA;
-            /* Màu xanh pastel nhấn */
             box-shadow: 0 0 0 3px rgba(127, 159, 186, 0.2);
         }
 
-        /* Nút Submit */
         .btn-submit {
             width: 100%;
             padding: 12px;
@@ -81,7 +72,6 @@
             background-color: #5a7d9a;
         }
 
-        /* Nút chuyển đổi loại (Thu nhập / Chi tiêu) */
         .toggle-type {
             display: flex;
             gap: 10px;
@@ -99,7 +89,6 @@
             transition: all 0.2s;
         }
 
-        /* Style cho Bảng (Table) */
         .custom-table {
             width: 100%;
             border-collapse: separate;
@@ -128,7 +117,6 @@
             border-bottom: none;
         }
 
-        /* Responsive: Trên điện thoại sẽ tự động xếp chồng lên nhau */
         @media (max-width: 768px) {
             .dashboard-layout {
                 flex-direction: column;
@@ -159,12 +147,12 @@
 
             <div class="toggle-type">
                 <a href="{{ route('transfer', 'expense') }}" class="toggle-btn" style="background: {{ $type === 'expense' ? '#fecaca' : '#f1f5f9' }}; 
-                          color: {{ $type === 'expense' ? '#b91c1c' : '#64748B' }};">
+                              color: {{ $type === 'expense' ? '#b91c1c' : '#64748B' }};">
                     Chi tiêu
                 </a>
 
                 <a href="{{ route('transfer', 'income') }}" class="toggle-btn" style="background: {{ $type === 'income' ? '#bbf7d0' : '#f1f5f9' }}; 
-                          color: {{ $type === 'income' ? '#15803d' : '#64748B' }};">
+                              color: {{ $type === 'income' ? '#15803d' : '#64748B' }};">
                     Thu nhập
                 </a>
             </div>

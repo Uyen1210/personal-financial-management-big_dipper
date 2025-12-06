@@ -102,13 +102,11 @@
             <p><i>Chọn một câu hỏi hoặc chat trực tiếp với AI...</i></p>
         </div>
 
-        {{-- Ô chat tự do --}}
         <div class="chat-row">
             <input id="chat-input" type="text" placeholder="Nhập câu hỏi của bạn..." class="chat-input">
             <button onclick="sendChat()" class="btn-send">Gửi</button>
         </div>
 
-        {{-- 3 câu hỏi mẫu --}}
         <div style="display:flex;flex-direction:column;gap:10px;">
             @foreach($questions as $q)
                 <button onclick="askOption('{{ addslashes($q) }}')" class="btn-option">
@@ -129,7 +127,6 @@
             chat.innerHTML += `<div class="msg-ai">AI: ${text}</div>`;
         }
 
-        // Gửi câu hỏi mẫu
         function askOption(question) {
             appendUserMessage(question);
 
@@ -152,7 +149,6 @@
                 .catch(() => appendAIMessage("Lỗi khi gọi API"));
         }
 
-        // Chat tự do
         function sendChat() {
             const input = document.getElementById('chat-input');
             const text = input.value.trim();

@@ -4,14 +4,12 @@
 
 @section('content')
     <style>
-        /* --- Layout 2 cột (Giống trang Transfer) --- */
         .dashboard-layout {
             display: flex;
             gap: 30px;
             align-items: flex-start;
         }
 
-        /* Khung trắng bo góc */
         .card-box {
             background: #ffffff;
             padding: 30px;
@@ -28,7 +26,6 @@
             flex: 6.5;
         }
 
-        /* --- Form Styles --- */
         .form-group {
             margin-bottom: 20px;
         }
@@ -75,20 +72,15 @@
             background-color: #5a7d9a;
         }
 
-        /* --- Style riêng cho trang Budget (Cột phải) --- */
 
-        /* Lưới hiển thị các thẻ ngân sách */
         .budget-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            /* Tự động chia cột */
             gap: 20px;
         }
 
-        /* Thẻ ngân sách con (Mini Cards) */
         .budget-card {
             background-color: #F8FAFC;
-            /* Màu xám xanh rất nhạt */
             border: 1px solid #F1F5F9;
             border-radius: 12px;
             padding: 20px;
@@ -122,12 +114,10 @@
             font-size: 1.1rem;
         }
 
-        /* Nút hành động nhỏ (Sửa/Xóa) */
         .action-buttons {
             display: flex;
             gap: 10px;
             margin-top: auto;
-            /* Đẩy xuống đáy thẻ */
         }
 
         .btn-mini {
@@ -159,7 +149,6 @@
             background: #fecaca;
         }
 
-        /* Responsive mobile */
         @media (max-width: 768px) {
             .dashboard-layout {
                 flex-direction: column;
@@ -253,7 +242,6 @@
 
     <script>
         function editBudget(category, amount) {
-            // Tự động điền dữ liệu vào form bên trái
             const catSelect = document.querySelector('select[name="category"]');
             const amtInput = document.querySelector('input[name="limit_amount"]');
 
@@ -261,10 +249,8 @@
                 catSelect.value = category;
                 amtInput.value = amount;
 
-                // Cuộn màn hình lên đầu (trên mobile) hoặc focus vào ô input
                 amtInput.focus();
 
-                // Hiệu ứng nhấp nháy nhẹ để người dùng biết form đã nhận dữ liệu
                 amtInput.style.backgroundColor = "#f0f9ff";
                 setTimeout(() => {
                     amtInput.style.backgroundColor = "#fff";

@@ -17,7 +17,7 @@ return new class extends Migration {
             $table->decimal('limit_amount', 12, 2);
             $table->timestamps();
 
-            $table->unique(['user_id', 'category']); // mỗi danh mục chỉ có 1 ngân sách
+            $table->unique(['user_id', 'category']);
         });
     }
 

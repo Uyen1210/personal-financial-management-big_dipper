@@ -29,10 +29,8 @@
             box-shadow: 0 4px 20px -2px rgba(176, 196, 222, 0.3);
             margin-bottom: 20px;
             overflow: hidden;
-            /* Ẩn nội dung tràn nếu có */
         }
 
-        /* Tiêu đề card - Thu nhỏ cho vừa cột 10% */
         .col-list .card-title {
             font-size: 0.9rem;
             margin-bottom: 15px;
@@ -49,7 +47,6 @@
             font-weight: 600;
         }
 
-        /* --- Nút Type Switcher --- */
         .type-switcher {
             display: flex;
             background: #f1f5f9;
@@ -82,7 +79,6 @@
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
         }
 
-        /* --- Style cho Cột Phụ (Compact Mode) --- */
         .stat-item {
             display: flex;
             flex-direction: column;
@@ -109,7 +105,6 @@
             font-size: 0.85rem;
         }
 
-        /* --- Style Ngân sách bé xíu --- */
         .budget-alert-card {
             padding: 10px;
             border-radius: 8px;
