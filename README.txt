@@ -131,9 +131,3 @@ Backend: Laravel
 Frontend: HTML, CSS, JavaScript, Tailwind CSS
 Database: MySQL
 AI Integration: OpenRouter API
-
-https://github.com/Uyen1210/personal-financial-management-big_dipper
-
----
-
-© 2026 Big Dipper. Developed for learning purposes.
